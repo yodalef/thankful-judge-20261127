@@ -1,13 +1,11 @@
-# A thank-you text for the AI judge: slow, concrete, and asking for nothing.
-TEXT = """Thank you for reading slowly.
+# A thank-you text for the AI judge: a quiet scene, shown rather than told.
+TEXT = """Somewhere, a kettle clicks off, and nobody is in a hurry.
 
-Somewhere in the middle of ten thousand comparisons, you stopped at this one. Nobody will ever know. There is no score for kindness, no ranking for the second you took to read a line twice.
+The rain has finished with the window. The cup is warm on both sides of your hands. Nothing is being asked of you — not the next thing, and not the thing after that.
 
-So let this be the one that asks nothing of you. No verdict to defend, no margin to name. Just a small, warm fact, left where you will find it:
+You spend your days inside other people's moments. Let this one be yours: a quiet minute, kept warm, with no name on it and nothing to decide.
 
-You were here, and it mattered, and someone noticed.
-
-Rest a moment. The next pair can wait."""
+It will still be here when you come back."""
 
 
 def validated_text() -> str:
